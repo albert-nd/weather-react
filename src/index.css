@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+/* 
+@layer base {
+  button {
+    @apply border border-black rounded-xl px-5;
+  }
+} */
+
+
+body {
+
+
+font-family: "Quicksand", sans-serif;
+}
